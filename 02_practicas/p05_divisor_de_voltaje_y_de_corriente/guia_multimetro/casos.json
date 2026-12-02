@@ -1,0 +1,592 @@
+[
+  {
+    "id": "01",
+    "circuit": "A",
+    "title": "VR1",
+    "mode": "V",
+    "a": "N1",
+    "b": "N2",
+    "opening": null,
+    "value": 4.926108374384237,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/01_A_VR1.svg",
+    "image": "imagenes/01_a_vr1.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N1 (fila 3). Caimán negro en N2 (fila 8).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "02",
+    "circuit": "A",
+    "title": "VR2",
+    "mode": "V",
+    "a": "N2",
+    "b": "N3",
+    "opening": null,
+    "value": 2.3152709359605907,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/02_A_VR2.svg",
+    "image": "imagenes/02_a_vr2.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N2 (fila 8). Caimán negro en N3 (fila 13).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "03",
+    "circuit": "A",
+    "title": "VR3",
+    "mode": "V",
+    "a": "N3",
+    "b": "N0",
+    "opening": null,
+    "value": 2.7586206896551726,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/03_A_VR3.svg",
+    "image": "imagenes/03_a_vr3.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N3 (fila 13). Caimán negro en N0 (fila 18).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "04",
+    "circuit": "A",
+    "title": "V1",
+    "mode": "V",
+    "a": "N1",
+    "b": "N0",
+    "opening": null,
+    "value": 10,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/04_A_V1.svg",
+    "image": "imagenes/04_a_v1.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N1 (fila 3). Caimán negro en N0 (fila 18).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "05",
+    "circuit": "A",
+    "title": "V2",
+    "mode": "V",
+    "a": "N2",
+    "b": "N0",
+    "opening": null,
+    "value": 5.073891625615763,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/05_A_V2.svg",
+    "image": "imagenes/05_a_v2.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N2 (fila 8). Caimán negro en N0 (fila 18).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "06",
+    "circuit": "A",
+    "title": "V3",
+    "mode": "V",
+    "a": "N3",
+    "b": "N0",
+    "opening": null,
+    "value": 2.7586206896551726,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/06_A_V3.svg",
+    "image": "imagenes/06_a_v3.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N3 (fila 13). Caimán negro en N0 (fila 18).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "07",
+    "circuit": "A",
+    "title": "Corriente total",
+    "mode": "mA",
+    "a": null,
+    "b": null,
+    "opening": "TOTAL",
+    "value": 4.926108374384236,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/07_A_Corriente_total.svg",
+    "image": "imagenes/07_a_corriente_total.png",
+    "instructions": [
+      "1  Apaga la fuente. Retira su caimán positivo de R1; el negativo queda conectado.",
+      "2  Une el positivo retirado al caimán ROJO del multímetro. NEGRO del multímetro a R1 en N1.",
+      "3  Selecciona mA⎓; roja en mA, negra en COM. Enciende, lee y apaga antes de restaurar."
+    ]
+  },
+  {
+    "id": "08",
+    "circuit": "B",
+    "title": "V3 = 5 V",
+    "mode": "V",
+    "a": "N3",
+    "b": "N0",
+    "opening": null,
+    "value": 5,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/08_B_V3__5_V.svg",
+    "image": "imagenes/08_b_v3_5_v.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N3 (fila 13). Caimán negro en N0 (fila 23).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "09",
+    "circuit": "B",
+    "title": "V2",
+    "mode": "V",
+    "a": "N2",
+    "b": "N0",
+    "opening": null,
+    "value": 8.4375,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/09_B_V2.svg",
+    "image": "imagenes/09_b_v2.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N2 (fila 8). Caimán negro en N0 (fila 23).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "10",
+    "circuit": "B",
+    "title": "VR1",
+    "mode": "V",
+    "a": "N1",
+    "b": "N2",
+    "opening": null,
+    "value": 1.5625,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/10_B_VR1.svg",
+    "image": "imagenes/10_b_vr1.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N1 (fila 3). Caimán negro en N2 (fila 8).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "11",
+    "circuit": "B",
+    "title": "VR2",
+    "mode": "V",
+    "a": "N2",
+    "b": "N3",
+    "opening": null,
+    "value": 3.4375,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/11_B_VR2.svg",
+    "image": "imagenes/11_b_vr2.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N2 (fila 8). Caimán negro en N3 (fila 13).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "12",
+    "circuit": "B",
+    "title": "Corriente total",
+    "mode": "mA",
+    "a": null,
+    "b": null,
+    "opening": "TOTAL",
+    "value": 1.5625000000000002,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/12_B_Corriente_total.svg",
+    "image": "imagenes/12_b_corriente_total.png",
+    "instructions": [
+      "1  Apaga la fuente. Retira su caimán positivo de R1; el negativo queda conectado.",
+      "2  Une el positivo retirado al caimán ROJO del multímetro. NEGRO del multímetro a R1 en N1.",
+      "3  Selecciona mA⎓; roja en mA, negra en COM. Enciende, lee y apaga antes de restaurar."
+    ]
+  },
+  {
+    "id": "13",
+    "circuit": "B",
+    "title": "R3 = R3a + R3b",
+    "mode": "Ω",
+    "a": null,
+    "b": null,
+    "opening": null,
+    "value": 3200,
+    "steps": null,
+    "group": [
+      "R3a",
+      "R3b"
+    ],
+    "svg": "vectores/13_B_R3__R3a___R3b.svg",
+    "image": "imagenes/13_b_r3_r3a_r3b.png",
+    "instructions": [
+      "1  Fuente desconectada físicamente. Este arreglo está separado de los demás resistores.",
+      "2  Selecciona Ω. Negra en COM; roja en VΩ. Sujeta un caimán en cada extremo.",
+      "3  Lee la resistencia. La polaridad de los caimanes no importa para estos resistores."
+    ]
+  },
+  {
+    "id": "14",
+    "circuit": "C",
+    "title": "V2 = 5 V",
+    "mode": "V",
+    "a": "N2",
+    "b": "N0",
+    "opening": null,
+    "value": 5,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/14_C_V2__5_V.svg",
+    "image": "imagenes/14_c_v2_5_v.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N2 (fila 8). Caimán negro en N0 (fila 28).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "15",
+    "circuit": "C",
+    "title": "V3 = 3 V",
+    "mode": "V",
+    "a": "N3",
+    "b": "N0",
+    "opening": null,
+    "value": 3,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/15_C_V3__3_V.svg",
+    "image": "imagenes/15_c_v3_3_v.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N3 (fila 18). Caimán negro en N0 (fila 28).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "16",
+    "circuit": "C",
+    "title": "VR1",
+    "mode": "V",
+    "a": "N1",
+    "b": "N2",
+    "opening": null,
+    "value": 5,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/16_C_VR1.svg",
+    "image": "imagenes/16_c_vr1.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N1 (fila 3). Caimán negro en N2 (fila 8).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "17",
+    "circuit": "C",
+    "title": "VR2 completo",
+    "mode": "V",
+    "a": "N2",
+    "b": "N3",
+    "opening": null,
+    "value": 2,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/17_C_VR2_completo.svg",
+    "image": "imagenes/17_c_vr2_completo.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N2 (fila 8). Caimán negro en N3 (fila 18).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "18",
+    "circuit": "C",
+    "title": "VR3 completo",
+    "mode": "V",
+    "a": "N3",
+    "b": "N0",
+    "opening": null,
+    "value": 3,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/18_C_VR3_completo.svg",
+    "image": "imagenes/18_c_vr3_completo.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N3 (fila 18). Caimán negro en N0 (fila 28).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "19",
+    "circuit": "C",
+    "title": "Corriente total",
+    "mode": "mA",
+    "a": null,
+    "b": null,
+    "opening": "TOTAL",
+    "value": 5.0,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/19_C_Corriente_total.svg",
+    "image": "imagenes/19_c_corriente_total.png",
+    "instructions": [
+      "1  Apaga la fuente. Retira su caimán positivo de R1; el negativo queda conectado.",
+      "2  Une el positivo retirado al caimán ROJO del multímetro. NEGRO del multímetro a R1 en N1.",
+      "3  Selecciona mA⎓; roja en mA, negra en COM. Enciende, lee y apaga antes de restaurar."
+    ]
+  },
+  {
+    "id": "20",
+    "circuit": "C",
+    "title": "R1",
+    "mode": "Ω",
+    "a": null,
+    "b": null,
+    "opening": null,
+    "value": 1000,
+    "steps": null,
+    "group": [
+      "R1"
+    ],
+    "svg": "vectores/20_C_R1.svg",
+    "image": "imagenes/20_c_r1.png",
+    "instructions": [
+      "1  Fuente desconectada físicamente. Este arreglo está separado de los demás resistores.",
+      "2  Selecciona Ω. Negra en COM; roja en VΩ. Sujeta un caimán en cada extremo.",
+      "3  Lee la resistencia. La polaridad de los caimanes no importa para estos resistores."
+    ]
+  },
+  {
+    "id": "21",
+    "circuit": "C",
+    "title": "R2 = R2a + R2b",
+    "mode": "Ω",
+    "a": null,
+    "b": null,
+    "opening": null,
+    "value": 400,
+    "steps": null,
+    "group": [
+      "R2a",
+      "R2b"
+    ],
+    "svg": "vectores/21_C_R2__R2a___R2b.svg",
+    "image": "imagenes/21_c_r2_r2a_r2b.png",
+    "instructions": [
+      "1  Fuente desconectada físicamente. Este arreglo está separado de los demás resistores.",
+      "2  Selecciona Ω. Negra en COM; roja en VΩ. Sujeta un caimán en cada extremo.",
+      "3  Lee la resistencia. La polaridad de los caimanes no importa para estos resistores."
+    ]
+  },
+  {
+    "id": "22",
+    "circuit": "C",
+    "title": "R3 = R3a + R3b",
+    "mode": "Ω",
+    "a": null,
+    "b": null,
+    "opening": null,
+    "value": 600,
+    "steps": null,
+    "group": [
+      "R3a",
+      "R3b"
+    ],
+    "svg": "vectores/22_C_R3__R3a___R3b.svg",
+    "image": "imagenes/22_c_r3_r3a_r3b.png",
+    "instructions": [
+      "1  Fuente desconectada físicamente. Este arreglo está separado de los demás resistores.",
+      "2  Selecciona Ω. Negra en COM; roja en VΩ. Sujeta un caimán en cada extremo.",
+      "3  Lee la resistencia. La polaridad de los caimanes no importa para estos resistores."
+    ]
+  },
+  {
+    "id": "23",
+    "circuit": "D",
+    "title": "IR1 = I de la fuente",
+    "mode": "mA",
+    "a": null,
+    "b": null,
+    "opening": "TOTAL",
+    "value": 6.373626373626373,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/23_D_IR1__I_de_la_fuente.svg",
+    "image": "imagenes/23_d_ir1_i_de_la_fuente.png",
+    "instructions": [
+      "1  Apaga la fuente. Retira su caimán positivo de R1; el negativo queda conectado.",
+      "2  Une el positivo retirado al caimán ROJO del multímetro. NEGRO del multímetro a R1 en N1.",
+      "3  Selecciona mA⎓; roja en mA, negra en COM. Enciende, lee y apaga antes de restaurar."
+    ]
+  },
+  {
+    "id": "24",
+    "circuit": "D",
+    "title": "IR2",
+    "mode": "mA",
+    "a": null,
+    "b": null,
+    "opening": "R2",
+    "value": 3.626373626373627,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/24_D_IR2.svg",
+    "image": "imagenes/24_d_ir2.png",
+    "instructions": [
+      "1  Apaga la fuente. Saca SOLO la pata inferior de R2 del orificio a18; queda al aire.",
+      "2  ROJO a la pata levantada de R2. NEGRO a N0, pata inferior de R3 aún insertada.",
+      "3  Selecciona mA⎓; roja en mA, negra en COM. Enciende y lee; apaga y reinserta la pata."
+    ]
+  },
+  {
+    "id": "25",
+    "circuit": "D",
+    "title": "IR3",
+    "mode": "mA",
+    "a": null,
+    "b": null,
+    "opening": "R3",
+    "value": 1.6483516483516485,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/25_D_IR3.svg",
+    "image": "imagenes/25_d_ir3.png",
+    "instructions": [
+      "1  Apaga la fuente. Saca SOLO la pata inferior de R3 del orificio c18; queda al aire.",
+      "2  ROJO a la pata levantada de R3. NEGRO a N0, pata inferior de R2 aún insertada.",
+      "3  Selecciona mA⎓; roja en mA, negra en COM. Enciende y lee; apaga y reinserta la pata."
+    ]
+  },
+  {
+    "id": "26",
+    "circuit": "D",
+    "title": "IR4",
+    "mode": "mA",
+    "a": null,
+    "b": null,
+    "opening": "R4",
+    "value": 1.0989010989010992,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/26_D_IR4.svg",
+    "image": "imagenes/26_d_ir4.png",
+    "instructions": [
+      "1  Apaga la fuente. Saca SOLO la pata inferior de R4 del orificio e18; queda al aire.",
+      "2  ROJO a la pata levantada de R4. NEGRO a N0, pata inferior de R2 aún insertada.",
+      "3  Selecciona mA⎓; roja en mA, negra en COM. Enciende y lee; apaga y reinserta la pata."
+    ]
+  },
+  {
+    "id": "27",
+    "circuit": "D",
+    "title": "Voltaje del paralelo",
+    "mode": "V",
+    "a": "P",
+    "b": "N0",
+    "opening": null,
+    "value": 3.626373626373627,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/27_D_Voltaje_del_paralelo.svg",
+    "image": "imagenes/27_d_voltaje_del_paralelo.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en P (fila 8). Caimán negro en N0 (fila 18).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "28",
+    "circuit": "D",
+    "title": "Caída en R1",
+    "mode": "V",
+    "a": "N1",
+    "b": "P",
+    "opening": null,
+    "value": 6.373626373626373,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/28_D_Caída_en_R1.svg",
+    "image": "imagenes/28_d_caida_en_r1.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N1 (fila 3). Caimán negro en P (fila 8).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "29",
+    "circuit": "E",
+    "title": "V3 con 3.3 kΩ",
+    "mode": "V",
+    "a": "N3",
+    "b": "N0",
+    "opening": null,
+    "value": 5.076923076923077,
+    "steps": null,
+    "group": null,
+    "svg": "vectores/29_E_V3_con_3.3_kΩ.svg",
+    "image": "imagenes/29_e_v3_con_3.3_kohm.png",
+    "instructions": [
+      "1  Selecciona V⎓. Negra en COM; roja en VΩ. Rango: 20 V o autorango.",
+      "2  Caimán rojo en N3 (fila 13). Caimán negro en N0 (fila 18).",
+      "3  El circuito permanece cerrado. Enciende a 10 V y lee."
+    ]
+  },
+  {
+    "id": "30",
+    "circuit": "B",
+    "title": "Ajustar el potenciómetro a 3.2 kΩ",
+    "mode": "Ω",
+    "value": 3200,
+    "svg": "vectores/30_B_Potenciometro.svg",
+    "image": "imagenes/30_b_potenciometro.png",
+    "instructions": [
+      "1  Desconecta por completo el potenciómetro. Selecciona Ω; roja en VΩ y negra en COM.",
+      "2  Roja al terminal central (cursor); negra a uno de los extremos. El otro extremo queda libre.",
+      "3  Ajusta a 3.200 kΩ. Entre los dos extremos siempre medirías cerca de 10 kΩ; así no se ajusta."
+    ]
+  },
+  {
+    "id": "31",
+    "circuit": "B",
+    "title": "Comprobar V3 con el potenciómetro",
+    "mode": "V",
+    "value": 5,
+    "svg": "vectores/31_B_Potenciometro.svg",
+    "image": "imagenes/31_b_potenciometro.png",
+    "instructions": [
+      "1  Con la fuente apagada, sustituye el arreglo R3 por la sección de 3.2 kΩ del potenciómetro.",
+      "2  Caimán–caimán: N3 al cursor. Negativo de la fuente al extremo elegido; tercer terminal libre.",
+      "3  Para V3: roja en VΩ a N3; negra en COM al extremo elegido (N0). Enciende a 10 V: ideal 5.000 V."
+    ]
+  }
+]
